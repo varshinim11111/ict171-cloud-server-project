@@ -24,13 +24,13 @@ Rather than using a managed hosting service or pre-built image, everything was s
 
 ### 2.1 Instance Details
 - **AMI:** Ubuntu 22.04 LTS
-- **Instance type:** [e.g. t2.micro]
-- **Public IP:** 16.192.57.110
+- **Instance type:** t3.micro
+- **Public IP:** 16.171.142.99  
 - **Security group:** ports 22 (SSH), 80 (HTTP), 443 (HTTPS) open
 
 ### 2.2 Connecting via SSH
 ```bash
-ssh -i your-key.pem ubuntu@16.192.57.110
+ssh -i your-key.pem ubuntu@16.171.142.99  
 ```
 
 ### 2.3 Installing Apache
@@ -58,7 +58,7 @@ A free subdomain was registered through [DuckDNS](https://www.duckdns.org) and p
 
 - **Domain:** nicerecipes.duckdns.org
 - **Record type:** A record
-- **Points to:** 16.192.57.110
+- **Points to:** 16.171.142.99  
 
 Once saved, the domain resolved within a few minutes and the site loaded correctly in the browser.
 
