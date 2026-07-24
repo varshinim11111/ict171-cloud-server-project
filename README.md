@@ -8,7 +8,7 @@
 **Global IP address:** 16.171.142.99   
 
 **GitHub repository:** https://github.com/varshinim11111/ict171-cloud-server-project  
-**Video explainer:** Done in ECHO360
+**Video explainer:** https://youtu.be/mzwfZzv0ByI
 
 ---
 
