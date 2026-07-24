@@ -5,7 +5,7 @@
 **Live site:** https://nicerecipes.duckdns.org  
 **Global IP address:** 16.171.142.99
 **GitHub repository:** https://github.com/varshinim11111/ict171-cloud-server-project  
-**Video explainer:**
+**Video explainer:** Done in ECHO360
 ---
 
 ## 1. Project Overview
