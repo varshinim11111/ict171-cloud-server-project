@@ -3,10 +3,9 @@
 **Student Number:** 35792964  
 **Name:** Varshini Murali   
 **Live site:** https://nicerecipes.duckdns.org  
-**Global IP address:** 16.192.57.110  
+**Global IP address:** 16.171.142.99
 **GitHub repository:** https://github.com/varshinim11111/ict171-cloud-server-project  
-**Video explainer:** [YOUR VIDEO LINK — add after recording]  
-
+**Video explainer:**
 ---
 
 ## 1. Project Overview
